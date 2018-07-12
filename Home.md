@@ -39,7 +39,7 @@ strip.setPixelColor(n, color);
 ### Farbe anzeigen
 Die Farbe wird nicht mit jeder Änderung aktualisiert, sondern muss mit folgendem Befehl an die LEDs geschickt werden
 ```c++
-strip.show();
+refreshLED();
 ```
 ### Farbwert einer LED bekommen
 ```c++
