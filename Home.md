@@ -13,7 +13,7 @@ Wobei auch hier wieder die Nummer ersetzt werden muss.
 
 ## Mögliche Befehle der LED Libary ([Adafruit Neopixel](https://learn.adafruit.com/adafruit-neopixel-uberguide/arduino-library-use))
 
-Farbe für eine spezielle LED setzten
+### Farbe für eine spezielle LED setzten
 ```c++
 /*
 * n = Die ID der LED (mit 0 Index)
