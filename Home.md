@@ -12,3 +12,15 @@ void method1(){
 Wobei auch hier wieder die Nummer ersetzt werden muss.
 
 ## Mögliche Befehle der LED Libary ([Adafruit Neopixel](https://learn.adafruit.com/adafruit-neopixel-uberguide/arduino-library-use))
+
+Farbe für eine spezielle LED setzten
+```c++
+/*
+* n = Die ID der LED (mit 0 Index)
+* red = Der Rot-Anteil der Farbe (0-255)
+* green = Der Grün-Anteil der Farbe (0-255)
+* blue = Der Blau-Anteil der Farbe (0-255)
+*/
+strip.setPixelColor(n, red, green, blue);
+```
+
